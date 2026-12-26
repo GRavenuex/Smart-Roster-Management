@@ -6,8 +6,8 @@ A full-stack workforce and operations scheduling platform built for the **Datast
 
 ## Live Demo
 
-- **Frontend (Vercel):** `[Pending deployment — see docs/deployment-guide.md]`
-- **Backend API (Render):** `[Pending deployment — see docs/deployment-guide.md]`
+- **Application URL (Vercel):** https://smart-roster-management-olive.vercel.app
+- **Backend API Health Check:** https://smart-roster-management-olive.vercel.app/api/health
 - **Demo Credentials:** Provided privately in the assessment submission email *(never committed to GitHub)*.
 
 ---

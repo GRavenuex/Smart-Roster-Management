@@ -2,7 +2,8 @@
   "name": "smart-roster",
   "private": true,
   "version": "1.0.0",
-  "description": "Smart Roster Management System — Phase 1 (Datastraw Assessment)",
+  "type": "module",
+  "description": "Smart Roster Management System — Full Stack Workforce & Operations Management",
   "scripts": {
     "install:all": "npm install --prefix backend && npm install --prefix frontend",
     "dev:backend": "npm run dev --prefix backend",
@@ -10,6 +11,7 @@
     "build:backend": "npm run build --prefix backend",
     "build:frontend": "npm run build --prefix frontend",
     "build": "npm run build:backend && npm run build:frontend",
+    "vercel-build": "npm ci --prefix backend && npm run build --prefix backend && npm ci --prefix frontend && npm run build --prefix frontend",
     "lint:backend": "npm run lint --prefix backend",
     "lint:frontend": "npm run lint --prefix frontend",
     "lint": "npm run lint:backend && npm run lint:frontend",
@@ -17,5 +19,13 @@
     "typecheck:backend": "npm run typecheck --prefix backend",
     "typecheck:frontend": "npm run typecheck --prefix frontend",
     "typecheck": "npm run typecheck:backend && npm run typecheck:frontend"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "zod": "^3.24.2"
   }
 }
