@@ -27,3 +27,11 @@ Thumbs.db
 
 # Coverage
 coverage/
+
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+*.log
+.vercel/
